@@ -80,6 +80,9 @@ export function Footer() {
             Back to top
           </a>
         </div>
+        <p className="mt-4 text-sm text-night-muted">
+          Designed and built by {SITE.name} with React, TypeScript, Vite and Tailwind CSS.
+        </p>
       </Card>
     </footer>
   )

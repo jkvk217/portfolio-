@@ -211,6 +211,51 @@ export const CAPABILITIES: Capability[] = [
   },
 ]
 
+export type CaseStudy = {
+  id: string
+  title: string
+  company: string
+  problem: string
+  action: string
+  result: string
+}
+
+/**
+ * Three short accounts from the roles below. Every claim here comes from
+ * RESUME.md; nothing is inferred beyond what that file states.
+ */
+export const CASES: CaseStudy[] = [
+  {
+    id: 'star-micronics',
+    title: 'A printer fault that was not the printer',
+    company: 'Star Micronics America',
+    problem:
+      'Business customers reported printer faults that turned out to sit in the operating system or the point-of-sale app underneath.',
+    action:
+      'Worked through them by phone, email and live chat across Windows, macOS, iOS and Android, and pulled in third-party integration teams when the fault was in their software.',
+    result: 'Wrote instructional guides so the same question could be answered without a call, reducing repeat inquiries and building self-service.',
+  },
+  {
+    id: 'elevate-ccic',
+    title: 'Forms nobody could fill in',
+    company: 'Elevate CCIC (volunteer)',
+    problem:
+      'A community organisation was handing out print-only PDFs, and its site had accumulated assets faster than anyone could keep track of them.',
+    action:
+      'Converted every existing form into an interactive, fillable PDF and led the site migration that reworked performance, scalability and asset organisation.',
+    result: 'Document management became one consistent set of forms instead of a folder of versions.',
+  },
+  {
+    id: 'horace-mann',
+    title: 'Repeat checking at an insurance desk',
+    company: 'Horace Mann Insurance',
+    problem:
+      'Policyholder and agent enquiries arrived by phone and email while the documentation and correspondence behind them were checked by hand for accuracy, compliance and service quality.',
+    action: 'Identified the operational inefficiencies causing the repeat work and put workflow improvements in place.',
+    result: 'Process enhancements intended to improve service delivery and the customer experience.',
+  },
+]
+
 export type Role = {
   company: string
   title: string
@@ -400,6 +445,9 @@ export const EXPERIENCE: Role[] = [
   },
 ]
 
+/** The one-page CV, generated from this data by `npm run resume:pdf`. */
+export const RESUME_PDF = asset('/resume.pdf')
+
 export const TOOLS = [
   'Salesforce CRM',
   'Microsoft 365',
@@ -468,23 +516,17 @@ export const CONTACT = {
   eyebrow: 'Contact',
   intro:
     'Looking for someone who can take the ticket, calm the customer, coordinate the job and document the fix? Email or call, and I will reply the same day.',
+  openToIntro:
+    'Customer service, support, coordination and operations roles, on site around Springfield, Illinois, or remote. Full time, part time and contract work all welcome.',
   openTo: [
     'Customer Service Representative',
     'Customer Support Specialist',
     'Technical Support / Help Desk',
-    'Client Services Coordinator',
     'Service Coordinator',
     'Operations Coordinator',
     'Administrative Assistant',
-    'Data Entry Specialist',
     'Quality Assurance Specialist',
-    'Retail Operations Specialist',
     'Inventory / Warehouse Coordinator',
-    'Scheduling & Dispatch',
-    'Team Lead / Supervisor',
-    'Brand Ambassador',
-    'IT Support Technician',
-    'Customer Experience Specialist',
   ],
   availability: ['Full time', 'Part time', 'On site', 'Remote', 'Contract'],
 }

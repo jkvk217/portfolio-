@@ -3,12 +3,22 @@ import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react'
 import { Card } from '../components/Card'
 import { Holo } from '../components/Holo'
 import { OpenToPanel } from '../components/OpenToPanel'
+import { useToast } from '../components/Overlay'
 import { PageHero } from '../components/Nav'
 import { CONTACT, SITE, emailLink } from '../data'
 import { useDocumentTitle } from '../lib/storage'
 
 export function Contact() {
   useDocumentTitle('Contact')
+  const toast = useToast()
+  const copyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(SITE.email)
+      toast('Email address copied')
+    } catch {
+      toast(SITE.email)
+    }
+  }
   return (
     <div className="grid gap-2 p-2">
       <PageHero title={CONTACT.title} eyebrow={CONTACT.eyebrow} intro={CONTACT.intro} art={<Holo kind="cloud" motion />} />
@@ -16,7 +26,16 @@ export function Contact() {
       <div className="grid gap-2 lg:grid-cols-[1.2fr_1fr] lg:items-start">
         <Card className="grid gap-10 p-6 sm:p-10">
           <div>
-            <p className="caps text-muted">Email</p>
+            <div className="flex items-center gap-3">
+              <p className="caps text-muted">Email</p>
+              <button
+                type="button"
+                onClick={copyEmail}
+                className="caps rounded-full border border-line-strong px-3 py-1.5 transition-colors hov:border-violet hov:text-violet"
+              >
+                Copy
+              </button>
+            </div>
             <a
               href={emailLink()}
               target="_blank"

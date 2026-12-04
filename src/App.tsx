@@ -9,6 +9,7 @@ import { Contact } from './pages/Contact'
 import { Experience } from './pages/Experience'
 import { Home } from './pages/Home'
 import { NotFound } from './pages/NotFound'
+import { ResumePrint } from './pages/ResumePrint'
 import { Skills } from './pages/Skills'
 
 /** Scroll to the top on a new page, or to the #hash target when there is one. */
@@ -47,6 +48,7 @@ function Pages() {
           <Route path="skills" element={<Skills />} />
           <Route path="about" element={<About />} />
           <Route path="contact" element={<Contact />} />
+          <Route path="resume" element={<ResumePrint />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </motion.main>

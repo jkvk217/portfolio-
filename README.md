@@ -18,7 +18,10 @@ skills, working habits and contact panels on a pale grey canvas.
 - **About** (`/about`): summary, numbers, how I work, education and
   certifications.
 - **Contact** (`/contact`): email, phone, location, availability and the roles
-  Jack is open to.
+  Jack is open to. The email address has a copy button for people without a
+  mail app.
+- **Resume** (`/resume`): a print-first version of the whole CV, and the source
+  of `public/resume.pdf`.
 - A 404 page.
 
 ## Run it
@@ -28,6 +31,7 @@ bun install
 bun run dev        # http://localhost:5305 (Vite + the Worker in workerd)
 bun run build      # dist/client (assets) + dist/creative_agency/index.js (Worker)
 bun run typecheck
+npm run resume:pdf # rebuild public/resume.pdf from /resume (needs the dev server)
 ```
 
 ## Edit it
@@ -100,6 +104,21 @@ APK.
 
 Set `JAVA_HOME` to a JDK 17+ and `ANDROID_HOME` to your SDK if the wrapper cannot
 find them. The signed APK installs on any phone running Android 7.0 or newer.
+
+## CV, sharing and search
+
+- `public/resume.pdf` is generated, not hand-made: run the dev server, then
+  `npm run resume:pdf`, and it prints `/resume` through headless Edge into that
+  file. Regenerate it whenever the content in `src/data.ts` changes. The
+  Experience page links to it, and `@media print` in `src/styles.css` also makes
+  any page print cleanly (no header, footer, artwork or colour).
+- `public/images/og-card.png` is the 1200×630 link-preview card used by the
+  Open Graph and Twitter tags in `index.html`, alongside a JSON-LD `Person`
+  block and a canonical URL.
+- `public/robots.txt` and `public/sitemap.xml` list only the site root on
+  purpose: GitHub Pages answers deep routes with a 404 status and the SPA shell,
+  so `/about`, `/skills`, `/experience` and `/contact` cannot be advertised to
+  crawlers without hash routing or prerendering.
 
 ## Deploy with Freebuff Sites
 

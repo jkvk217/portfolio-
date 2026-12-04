@@ -15,7 +15,7 @@ export function Nav({ tone = 'white' }: { tone?: 'white' | 'night' }) {
   const { pathname, hash } = useLocation()
   const light = tone === 'night'
   return (
-    <header className="relative z-10 flex h-14 items-center justify-between gap-4">
+    <header className="relative z-10 flex h-14 items-center justify-between gap-4 print:hidden">
       <Link to="/" aria-label={`${SITE.name} home`} className="round -m-1 rounded-full p-1">
         <Logo light={light} wordmark />
       </Link>

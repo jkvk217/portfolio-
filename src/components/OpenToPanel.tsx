@@ -30,6 +30,7 @@ export function OpenToPanel({ columns = 2, className }: { columns?: 2 | 4; class
 
       <div>
         <h2 className="caps text-night-muted">Open to</h2>
+        <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-night-muted">{CONTACT.openToIntro}</p>
         <ul
           className={cx('mt-4 grid grid-cols-2 gap-x-5 gap-y-3', columns === 4 && 'sm:grid-cols-4')}
         >
