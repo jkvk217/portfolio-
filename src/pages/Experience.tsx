@@ -16,7 +16,7 @@ export function Experience() {
       <PageHero
         title={['My', 'experience']}
         eyebrow={`${EXPERIENCE.length} roles since 2007`}
-        intro="Retail counters, repair benches, an insurance service desk, a virtual call centre, a printer help desk, a brand ambassador floor and an auto shop front desk. The same job in different clothes: find the problem, explain it clearly, close it properly."
+        intro="Retail counters, repair benches, an insurance service desk, a virtual call centre, a printer help desk and a brand ambassador floor. The same job in different clothes: find the problem, explain it clearly, close it properly."
         art={<Holo kind="cloud" motion />}
       />
 
