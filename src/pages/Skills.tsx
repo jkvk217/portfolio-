@@ -16,7 +16,7 @@ export function Skills() {
       <PageHero
         title={['What I', 'can do']}
         eyebrow="Five areas, one person"
-        intro="Technical support, customer service, operations, administrative support and retail operations. Whichever the ticket is, the job starts in the same place: understand it, then fix it properly."
+        intro="Customer service, technical support, service coordination, inventory and operations, administrative support. Whichever the job is, it starts in the same place: understand it, then do it properly."
         art={<Holo kind="sphere" motion />}
         aside={
           <ul className="mt-6 flex flex-wrap gap-1.5">

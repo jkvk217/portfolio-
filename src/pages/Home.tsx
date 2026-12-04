@@ -46,7 +46,7 @@ function Hero() {
           <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.55, ease: EASE }} className="mb-[clamp(1rem,4svh,2.6rem)]">
             <ArrowLink to="/contact">{HOME.reachOut}</ArrowLink>
           </motion.div>
-          <h1 id="hero-title" className="display text-right text-[clamp(3.1rem,15.6vw,5.4rem)] sm:text-[clamp(3.6rem,11.4vw,7rem)] lg:text-[min(8.2vw,15svh,8.6rem)]">
+          <h1 id="hero-title" className="display flex flex-col items-end text-right text-[clamp(3.1rem,15.6vw,5.4rem)] sm:text-[clamp(3.6rem,11.4vw,7rem)] lg:text-[min(8.2vw,15svh,8.6rem)]">
             {HOME.headline.map((line, i) => (
               <span key={line} className="block overflow-hidden pb-[0.04em]">
                 <motion.span className="block" initial={{ y: '105%' }} animate={{ y: 0 }} transition={{ duration: 1.1, delay: 0.15 + i * 0.12, ease: EASE }}>

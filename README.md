@@ -1,7 +1,7 @@
 # Jack Vink — portfolio
 
-A personal portfolio for Jack Vink, technical support and retail operations
-specialist in Springfield, Illinois. It takes the structure and visual language
+A personal portfolio for Jack H. Vink, working in customer service, technical
+support and service coordination in Springfield, Illinois. It takes the structure and visual language
 of the Lastwerk studio template and fills it with Jack's own history: fifteen
 years of retail, technical support, electronics repair and service advising.
 
@@ -78,16 +78,18 @@ the objects stop floating and figures show their final value; fades remain.
 
 ## Android app
 
-`android/` is a small native wrapper: one `WebView` activity serving the built
-site from inside the APK, so it works offline. It needs the Android SDK and a
-JDK (Android Studio's bundled JBR is fine). To rebuild after changing the site:
+`android/` is a small native wrapper: one `WebView` activity that opens
+`https://jkvk217.github.io/portfolio-/` over the network and keeps site links
+inside the app (`mailto:`, `tel:` and other schemes go to the rest of the phone).
+The launcher icon is the portrait in `public/images/jack.webp`, rasterised into
+`res/mipmap-*` (adaptive on Android 8+). It needs the Android SDK and a JDK 17+
+(Android Studio's bundled JBR is fine):
 
 ```sh
-bun run build                                   # writes dist/client
-rm -rf android/app/src/main/assets/* \
-  && cp -r dist/client/. android/app/src/main/assets/
 cd android && ./gradlew assembleRelease         # app/build/outputs/apk/release/
 ```
+
+The URL lives in `MainActivity.START_URL`.
 
 Release builds are signed with the key described by `android/keystore.properties`
 (`storeFile`, `storePassword`, `keyAlias`, `keyPassword`). That file and the

@@ -87,7 +87,7 @@ export function About() {
       <Card className="flex flex-col items-start justify-between gap-6 p-6 sm:flex-row sm:items-center sm:p-8">
         <div>
           <p className="display text-[clamp(1.8rem,1.4rem+1.4vw,2.6rem)] leading-[0.95]">Based in Springfield, Illinois</p>
-          <p className="mt-2 max-w-md text-muted">On site across central Illinois, or remote for help desks and phone support.</p>
+          <p className="mt-2 max-w-md text-muted">On site across central Illinois, or remote for customer service, help desks and phone support.</p>
         </div>
         <ButtonLink to="/contact" variant="violet" size="lg" iconRight={<ArrowRight className="size-5" />}>
           Contact me

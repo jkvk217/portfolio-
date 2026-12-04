@@ -1,100 +1,128 @@
-# Jack Vink — Resume (stored reference)
+# Jack H. Vink — Resume (stored reference)
 
-Source: `Jack_Vink_Resume.pdf` (attached 2026-11-21). Extracted text kept here for reuse.
+Source: `Jack_Vink_Resume.pdf` (attached 2026-12-04). Extracted text kept here for reuse.
+This replaces the 2026-11-21 version.
 
 ## Contact
 
-- Jack Vink
+- Jack H. Vink
+- Springfield, IL
 - +1 (217) 953-4486
 - jackhvink@gmail.com
-- Springfield, IL 62702
 
-## Summary
+## Objective
 
-Professional with 15+ years of retail and technical customer service experience,
-recognized for clear communication, attention to detail, and effective
-problem-solving. Proven ability to resolve complex issues, deliver exceptional
-customer satisfaction, and improve operational workflows in fast-paced
-environments.
+Seeking a meaningful, long-term position with an established organization where I
+can leverage over 15 years of experience in customer service, technical support,
+and service coordination to positively impact the lives of others. Eager to apply
+my skills and experience in a role that offers professional growth, personal
+fulfillment, and a genuine sense of purpose.
 
 ## Work experience
 
-**Independent Contractor | Retail Support Specialist** — Shiftsmart, Springfield, IL
+**Retail Support (Independent Contractor)** — Shiftsmart, Springfield, IL
 *September 2025 to Present*
 
-- Perform staging, bin preparation, and inventory management to ensure next-day operational readiness.
-- Maintain beverage and cold food displays while completing sanitation, stocking, and merchandising tasks in accordance with mobile app instructions.
-- Digitally document task completion and quality standards to ensure brand compliance.
+- Performed on-demand retail assignments involving inventory management, merchandise stocking, order preparation, and operational support.
 
 **Technical Services Representative** — Bunn-O-Matic Corporation, Springfield, IL
 *January 2025 to May 2025*
 
-- Supported field technicians with electrical troubleshooting of commercial beverage equipment.
-- Interpreted wiring schematics and technical manuals to identify solutions.
-- Documented cases and resolutions in Salesforce CRM to reduce repeat inquiries and service delays.
+- Provided Tier 2 technical support to field technicians servicing commercial beverage equipment.
+- Interpreted wiring schematics and technical manuals to diagnose electrical and operational issues.
+- Facilitated troubleshooting and service resolution through phone, email, and video support.
+- Documented reported issues, diagnostic procedures, and resolutions in Salesforce CRM.
 
 **Automotive Service Advisor** — 1 Stop Auto Shop, Inc, Springfield, IL
-*February 2024 to December 2024; also February 2011 to August 2017*
+*February 2024 to December 2024*
 
-- Managed shop workflow, inventory, and scheduling.
-- Prepared service estimates and coordinated technician diagnostics.
-- Handled customer communication, approvals, payments, and follow-up.
+- Documented customer concerns, prepared estimates, communicated recommendations, and obtained approvals.
+- Coordinated with technicians, parts suppliers, and customers to streamline workflows and ensure timely service.
+- Processed invoices, payments, and warranty claims while maintaining accurate service and transaction records.
+- Communicated service progress, costs, and timelines while addressing customers' individual needs.
+- Supported front office administration and assisted management with scheduling, and daily business operations.
 
 **Remote Support Specialist** — Star Micronics America, Inc., Remote
 *February 2023 to December 2023*
 
-- Provided multi-channel technical support to SMB customers using Star Micronics printers.
-- Troubleshot printer, OS, and POS application issues across Windows, macOS, iOS, and Android.
-- Created instructional guides to improve self-service and reduce repeat inquiries.
+- Provided technical support to business customers via phone, email, and live chat.
+- Diagnosed printer, operating system, and POS issues across Windows, macOS, iOS, and Android.
+- Collaborated with third-party integration teams to troubleshoot software compatibility issues.
+- Maintained accurate case documentation and service records in Salesforce CRM.
+- Developed instructional guides to simplify troubleshooting and promote customer self-service.
+
+**HP Brand Ambassador & Product Demonstrator** — 2020 Companies, Springfield, IL
+*June 2022 to October 2022*
+
+- Conducted product demonstrations and educated customers on HP computers, printers, and accessories.
+- Trained retail associates on product features, technical specifications, and sales strategies.
+- Tracked sales trends and store traffic in Salesforce CRM while maintaining merchandising standards.
 
 **Multimedia Specialist (Volunteer)** — Elevate CCIC, Inc., Mattoon, IL
 *March 2020 to June 2021*
 
-- Led a website redesign to improve navigation, consistency, and user experience.
-- Managed a site migration to improve performance, scalability, and asset organization.
-- Created digital marketing content using Adobe Creative Suite for web, social, and print.
-- Streamlined document management processes by converting all forms to fillable PDFs.
+- Led a website redesign to enhance navigation, visual consistency, and user experience.
+- Executed a website migration to optimize performance, scalability, and asset organization.
+- Produced digital marketing materials for web, social media, and print using Adobe Creative Suite.
+- Modernized document management by converting existing forms into interactive, fillable PDFs.
 
 **Technical Support Representative** — Conduent Incorporated & Kelly Services, Remote
 *December 2017 to December 2019*
 
-- Provided phone-based technical support in a high-volume virtual call center.
-- Troubleshot hardware, software, and Apple ID issues.
-- Guided customers through solutions and maintained detailed case documentation.
+- Delivered high-volume telephone support for Apple products in a virtual call center environment.
+- Diagnosed hardware, software, and application issues across macOS and iOS devices.
+- Resolved Apple ID authentication, account access, billing, and subscription concerns.
+- Guided customers through system configurations, software installations, and data recovery.
+- Administered warranty verification, repair arrangements, and equipment replacements.
+- Adapted communication to varying levels of technical proficiency while maintaining case records.
+- Maintained a 95% customer satisfaction (CSAT) rating across both technical support roles.
 
-**Electronics Repair Technician** — Rapid Repair, Springfield, IL
+**Repair Manager / Electronics Repair Technician** — Rapid Repair, Springfield, IL
 *June 2015 to December 2017*
 
-- Oversaw daily operations, diagnostics, repairs, and device testing.
-- Trained staff on repair procedures, service standards, and emerging technologies.
-- Managed inventory and scheduling to maintain operational efficiency.
+- Advanced from Electronics Repair Technician to Repair Manager.
+- Directed daily operations, repair workflows, and quality standards.
+- Maintained inventory levels and vendor relationships to ensure consistent service.
+- Trained staff in repair techniques, quality standards, and customer relations.
+- Performed hardware and software diagnostics and repairs on iOS and Android devices.
+- Explained diagnostic findings, repair options, pricing, and turnaround times to customers.
 
-**Automotive Retail Specialist** — AutoZone, Inc., Springfield, IL
-*October 2007 to March 2008*
+**Customer Service & Quality Assurance Specialist** — Horace Mann Insurance, Springfield, IL
+*January 2013 to October 2014*
 
-- Supervised warehouse and retail operations, staffing, and scheduling.
-- Managed order fulfillment, inventory, routing, and fleet maintenance.
-- Supported customer service and sales while maintaining high performance and reliability.
+- Delivered technical and administrative support to property and casualty clients and agents.
+- Addressed policyholder and agent inquiries via phone and email.
+- Reviewed documentation and correspondence for accuracy, compliance, and service quality.
+- Identified operational inefficiencies and implemented workflow improvements.
+- Developed process enhancements to improve service delivery and the customer experience.
+
+**Automotive Service Advisor (Operations & Staff Supervision)** — 1 Stop Auto Shop, Inc, Chatham, IL
+*February 2011 to August 2017*
+
+- Assumed increasing leadership responsibilities beyond the traditional service advisor role.
+- Organized technician workloads and service schedules to maximize operational efficiency.
+- Recruited, trained, and supervised technical staff while conducting performance evaluations.
+- Monitored key performance indicators, including profitability, labor hours, and technician efficiency.
+- Assisted with budgeting, payroll administration, and financial audits.
+- Oversaw inventory accuracy and replenishment, parts procurement, and vendor relationships.
+- Maintained workplace safety standards and ensured operational compliance.
+
+**Hub Coordinator (Retail & Warehouse Operations)** — AutoZone, Inc., Springfield, IL
+*October 2007 to February 2011*
+
+- Managed warehouse and retail operations, including staffing, scheduling, and resource allocation.
+- Directed order fulfillment, inventory control, and distribution to maintain accuracy and efficiency.
+- Planned delivery routes and coordinated fleet maintenance to support distribution operations.
+- Supervised personnel, delegated assignments, and monitored daily productivity.
+- Delivered personalized sales support while identifying customer needs and promoting retention.
+- Evaluated processes to identify opportunities for cost reduction and improved efficiency.
 
 ## Education
 
-- **General Studies (High School)** — Lawrence Education Center, Springfield, IL — January 2004 to December 2006
-- **Communication & Media (Trade School)** — Capital Area Career Center, Springfield, IL — June 2005 to June 2006
+- **High School Diploma** — Lawrence Education Center, Springfield, IL
 
-## Licenses and certifications
+## Not in this version but kept on the site
 
-- Windows Accreditation — 2022 to Present
-- Microsoft 365 Accreditation — 2022 to Present
-
-## Skills
-
-Order Fulfillment & Logistics · Scheduling & Operational Coordination · Retail Sales,
-Customer Engagement & Retention · Workflow & Process Improvement · Cash Handling &
-Payment Processing · Wiring Schematic Interpretation · Organization & Time Management ·
-Point-of-Sale (POS) Systems · Quality Assurance & Brand Compliance · Technical
-Documentation & Case Management · Equipment Diagnostics & Repair · Attention to Detail
-& Adaptability · Verbal & Written Communication · Technical Support & Help Desk
-Operations · CRM Software & Database Management · Administrative Support & Data Entry ·
-Inventory & Warehouse Management · Analytical Problem-Solving · Windows, macOS, iOS &
-Android Proficiency · Automotive Service Writing · Digital Media Production & Content
-Management · Staff Supervision, Training & Development · Microsoft 365 Applications
+The 2026-11-21 resume also listed the Capital Area Career Center trade school
+programme and two accreditations (Windows, Microsoft 365, 2022 to present). The
+new PDF leaves both out; the site keeps them until told otherwise.
