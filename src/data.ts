@@ -88,7 +88,7 @@ export const HOME = {
     'Fifteen years across retail counters, repair benches, an insurance service desk, a virtual call centre and technical help desks. I diagnose the actual problem, explain it in plain language, keep the paperwork straight and write down the fix so the next person does not start from scratch.',
   approachTitle: ['How I', 'work'],
   experienceTitle: ['Where I', 'have worked'],
-  toolsLabel: 'Systems and tools I work with',
+  toolsLabel: 'What the work is done with',
   cta: {
     title: ['Hiring, or', 'need cover?'],
     body: 'I am open to full-time and contract work in customer service, technical support, service coordination, administrative support and retail operations, in Springfield or remote.',
@@ -448,17 +448,15 @@ export const EXPERIENCE: Role[] = [
 /** The one-page CV, generated from this data by `npm run resume:pdf`. */
 export const RESUME_PDF = asset('/resume.pdf')
 
-export const TOOLS = [
-  'Salesforce CRM',
-  'Microsoft 365',
-  'Windows',
-  'macOS',
-  'iOS',
-  'Android',
-  'Adobe Creative Suite',
-  'Point-of-sale systems',
-  'Wiring schematics',
-  'Fillable PDF forms',
+/**
+ * What the work is actually done with: the channels, the software, and the
+ * systems that generate the tickets. Grouped so each line is specific, rather
+ * than a flat list of everything ever touched.
+ */
+export const TOOL_GROUPS = [
+  { label: 'Support channels', items: ['Phone', 'Email', 'Live chat', 'Video support', 'In person'] },
+  { label: 'Software', items: ['Salesforce CRM', 'Microsoft 365', 'Adobe Creative Suite'] },
+  { label: 'Systems I support', items: ['Windows', 'macOS', 'iOS', 'Android', 'POS terminals', 'Receipt & label printers'] },
 ]
 
 export const ABOUT = {

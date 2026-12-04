@@ -1,4 +1,4 @@
-import { SITE, EXPERIENCE, ABOUT, TOOLS } from '../data'
+import { SITE, EXPERIENCE, ABOUT, TOOL_GROUPS } from '../data'
 import { useDocumentTitle } from '../lib/storage'
 
 /**
@@ -108,7 +108,14 @@ export function ResumePrint() {
         <h2 id="resume-tools" className="caps text-muted">
           Systems and tools
         </h2>
-        <p className="mt-2 text-[15px] text-ink-2">{TOOLS.join(' · ')}</p>
+        <div className="mt-2 grid gap-1.5 text-[15px] text-ink-2">
+          {TOOL_GROUPS.map((group) => (
+            <p key={group.label}>
+              <span className="text-muted">{group.label}: </span>
+              {group.items.join(' · ')}
+            </p>
+          ))}
+        </div>
       </section>
 
       <p className="mt-8 border-t border-line pt-4 text-sm text-muted">References available on request.</p>

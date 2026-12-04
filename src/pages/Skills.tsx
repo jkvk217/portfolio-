@@ -5,7 +5,7 @@ import { ButtonLink } from '../components/Button'
 import { Card } from '../components/Card'
 import { Holo } from '../components/Holo'
 import { PageHero } from '../components/Nav'
-import { CAPABILITIES, TOOLS } from '../data'
+import { CAPABILITIES, TOOL_GROUPS } from '../data'
 import { cx } from '../lib/cx'
 import { useDocumentTitle } from '../lib/storage'
 
@@ -71,14 +71,19 @@ export function Skills() {
             Where I used them
           </ArrowLink>
         </Card>
-        <Card className="p-6 sm:p-8">
-          <ul className="flex flex-wrap gap-2">
-            {TOOLS.map((tool) => (
-              <li key={tool} className="round inline-flex h-10 items-center rounded-full bg-soft px-4 text-[15px] font-medium">
-                {tool}
-              </li>
-            ))}
-          </ul>
+        <Card className="grid gap-6 p-6 sm:p-8">
+          {TOOL_GROUPS.map((group) => (
+            <div key={group.label}>
+              <p className="caps text-muted">{group.label}</p>
+              <ul className="mt-2 flex flex-wrap gap-2">
+                {group.items.map((item) => (
+                  <li key={item} className="round inline-flex h-10 items-center rounded-full bg-soft px-4 text-[15px] font-medium">
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </Card>
       </div>
 

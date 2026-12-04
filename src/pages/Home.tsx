@@ -9,7 +9,7 @@ import { ExperienceRow } from '../components/ExperienceRow'
 import { Holo } from '../components/Holo'
 import { Nav } from '../components/Nav'
 import { CapabilityCard } from '../components/ServiceCard'
-import { APPROACH, CAPABILITIES, EXPERIENCE, HOME, TOOLS } from '../data'
+import { APPROACH, CAPABILITIES, EXPERIENCE, HOME, TOOL_GROUPS } from '../data'
 import { cx } from '../lib/cx'
 import { useDocumentTitle } from '../lib/storage'
 
@@ -166,26 +166,33 @@ function Tools() {
   return (
     <section aria-labelledby="tools-title" className="grid gap-2 lg:grid-cols-[1fr_1.45fr]">
       <Card className="flex min-h-[320px] flex-col justify-between gap-8 p-6 sm:p-8">
-        <Title id="tools-title" lines={['Systems', 'I use']} align="left" />
+        <Title id="tools-title" lines={['What I', 'work in']} align="left" />
         <div className="flex items-end justify-between gap-6">
           <div className="w-28" aria-hidden>
             <Holo kind="star" motion />
           </div>
           <p className="max-w-[16rem] text-right text-muted">
-            Salesforce CRM, Microsoft 365 and four operating systems, used in the roles above rather than listed.
+            Three things, in every role: the channels a customer reaches me on, the software the notes live in, and the machines that generate the tickets.
           </p>
         </div>
       </Card>
       <Card tone="violet" className="flex flex-col justify-between gap-8 p-6 sm:p-10">
         <p className="caps text-white/80">{HOME.toolsLabel}</p>
-        <ul className="flex flex-wrap gap-2">
-          {TOOLS.map((tool) => (
-            <li key={tool} className="round inline-flex h-10 items-center rounded-full bg-white/14 px-4 text-[15px] font-medium text-white">
-              {tool}
-            </li>
+        <div className="grid gap-5">
+          {TOOL_GROUPS.map((group) => (
+            <div key={group.label}>
+              <p className="caps text-white/70">{group.label}</p>
+              <ul className="mt-2 flex flex-wrap gap-2">
+                {group.items.map((item) => (
+                  <li key={item} className="round inline-flex h-10 items-center rounded-full bg-white/14 px-4 text-[15px] font-medium text-white">
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
           ))}
-        </ul>
-        <p className="text-[15px] text-white/85">Fluent on Windows, macOS, iOS and Android, and comfortable reading a wiring schematic before touching a machine.</p>
+        </div>
+        <p className="text-[15px] text-white/85">Phone, email, chat and screen-share are the day-to-day. Printers, POS terminals and the devices around them are usually what the call is about.</p>
       </Card>
     </section>
   )
