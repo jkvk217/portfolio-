@@ -158,6 +158,12 @@ function Experience() {
           </li>
         ))}
       </ul>
+      <Card className="p-6 sm:p-8">
+        <p className="max-w-2xl text-[15px] text-balance text-muted">
+          That is the four most recent of {EXPERIENCE.length} roles. Click <span className="font-medium text-ink">Full experience</span> above for the complete history: every
+          employer, date and responsibility.
+        </p>
+      </Card>
     </section>
   )
 }
