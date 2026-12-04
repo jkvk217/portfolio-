@@ -9,6 +9,7 @@ This replaces the 2026-11-21 version.
 - Springfield, IL
 - +1 (217) 953-4486
 - jackhvink@gmail.com
+- linkedin.com/in/jackvink
 
 ## Objective
 

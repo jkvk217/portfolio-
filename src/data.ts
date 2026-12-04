@@ -19,7 +19,7 @@ export const SITE = {
   address: ['Springfield, IL 62702'],
   hours: 'Open to full-time, part-time, contract and remote roles',
   socials: [
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/jackvink/' },
     { label: 'Email', href: emailLink() },
   ],
 }
@@ -78,8 +78,8 @@ export const HOME = {
     { value: 11, label: ['Roles across', 'retail and tech'] },
     { value: 4, label: ['Platforms', 'supported'] },
   ],
-  captionTop: 'Fifteen years of keeping customers, systems and stock moving.',
-  captionBottom: 'Tier 2 troubleshooting, service estimates and plain-language documentation.',
+  captionTop: 'Technical support and operations specialist.',
+  captionBottom: 'A customer-focused problem solver across retail, automotive and repair.',
   headline: ['Service', 'support', 'operations'],
   reachOut: 'Get in touch',
   skillsTitle: ['What I', 'bring'],
