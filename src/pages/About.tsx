@@ -80,7 +80,7 @@ export function About() {
               </li>
             ))}
           </ul>
-          <p className="mt-5 text-[15px] text-muted">Both current, refreshed each year.</p>
+          <p className="mt-5 text-[15px] text-muted">Both held since 2022.</p>
         </Card>
       </div>
 

@@ -172,7 +172,7 @@ function Tools() {
             <Holo kind="star" motion />
           </div>
           <p className="max-w-[16rem] text-right text-muted">
-            Salesforce CRM, Microsoft 365 and four operating systems, used daily rather than listed.
+            Salesforce CRM, Microsoft 365 and four operating systems, used in the roles above rather than listed.
           </p>
         </div>
       </Card>

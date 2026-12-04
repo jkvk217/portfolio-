@@ -13,7 +13,7 @@ export const emailLink = (subject?: string) =>
 
 export const SITE = {
   name: 'Jack H. Vink',
-  tagline: 'Customer service, technical support and service coordination',
+  tagline: 'Customer service, technical support, operations and administrative support',
   email: EMAIL,
   phone: '+1 (217) 953-4486',
   address: ['Springfield, IL 62702'],
@@ -78,8 +78,8 @@ export const HOME = {
     { value: 11, label: ['Roles across', 'retail and tech'] },
     { value: 4, label: ['Platforms', 'supported'] },
   ],
-  captionTop: 'Technical support and operations specialist.',
-  captionBottom: 'A customer-focused problem solver across retail, service desks and repair.',
+  captionTop: 'Fifteen years in customer service, support and operations.',
+  captionBottom: 'From the front counter to the help desk to the warehouse floor.',
   headline: ['Service', 'support', 'operations'],
   reachOut: 'Get in touch',
   skillsTitle: ['What I', 'bring'],
@@ -422,7 +422,7 @@ export const ABOUT = {
     { value: 15, label: 'Years in service roles' },
     { value: 11, label: 'Roles across retail and tech' },
     { value: 4, label: 'Platforms supported' },
-    { value: 2, label: 'Current accreditations' },
+    { value: 2, label: 'Accreditations held' },
   ],
   values: [
     {
@@ -479,7 +479,7 @@ export const CONTACT = {
     'Team Lead / Supervisor',
     'Brand Ambassador',
     'IT Support Technician',
-    'Desktop Support Technician',
+    'Customer Experience Specialist',
   ],
   availability: ['Full time', 'Part time', 'On site', 'Remote', 'Contract'],
 }
