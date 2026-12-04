@@ -21,10 +21,10 @@ android {
 
     defaultConfig {
         applicationId = "com.jkvk217.portfolio"
-        minSdk = 24
+        minSdk = 21
         targetSdk = 34
-        versionCode = 5
-        versionName = "1.4"
+        versionCode = 7
+        versionName = "1.6"
     }
 
     signingConfigs {
@@ -34,6 +34,11 @@ android {
                 storePassword = keystoreProperties.getProperty("storePassword")
                 keyAlias = keystoreProperties.getProperty("keyAlias")
                 keyPassword = keystoreProperties.getProperty("keyPassword")
+                // Some OEM installers and older Android versions still expect the
+                // JAR (v1) signature, so sign with every scheme.
+                enableV1Signing = true
+                enableV2Signing = true
+                enableV3Signing = true
             }
         }
     }
