@@ -67,6 +67,11 @@ export function About() {
               </li>
             ))}
           </ul>
+          <div className="mt-5">
+            <p className="caps text-violet">{ABOUT.study.label}</p>
+            <p className="mt-1 text-lg leading-tight font-medium tracking-[-0.03em]">{ABOUT.study.title}</p>
+            <p className="mt-1 text-sm text-muted">{ABOUT.study.body}</p>
+          </div>
         </Card>
         <Card as="section" aria-labelledby="certs-title" className="p-6 sm:p-8">
           <h2 id="certs-title" className="caps text-muted">

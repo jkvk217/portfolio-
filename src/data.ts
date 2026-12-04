@@ -456,6 +456,11 @@ export const ABOUT = {
     { name: 'Windows Accreditation', dates: '2022 to present' },
     { name: 'Microsoft 365 Accreditation', dates: '2022 to present' },
   ],
+  study: {
+    label: 'Studying now',
+    title: 'Front-End Development',
+    body: 'Currently studying front-end development, alongside the service work above.',
+  },
 }
 
 export const CONTACT = {
