@@ -53,7 +53,7 @@ export const IMAGES = {
   aurora: { src: asset('/images/aurora.webp'), alt: 'Soft translucent 3D forms in mint, peach and lilac on a pale background' },
   fold: { src: asset('/images/fold.webp'), alt: 'Geometric shapes pressed into cream cotton paper beside a stack of colour-blocked book covers' },
   halcyon: { src: asset('/images/halcyon.webp'), alt: 'Calm hotel lobby with a curved travertine reception desk and warm indirect light' },
-  jack: { src: asset('/images/jack.webp'), alt: 'Jack Vink' },
+  jack: { src: asset('/images/jack.webp'), alt: 'Jack H. Vink' },
   kite: { src: asset('/images/kite.webp'), alt: 'Orange technical jacket hung against a green wall in hard sunlight' },
   meridian: { src: asset('/images/meridian.webp'), alt: 'Two phones showing a banking app on a cobalt blue background' },
   nocturne: { src: asset('/images/nocturne.webp'), alt: 'Swirling violet, magenta and teal liquid on black' },
@@ -491,5 +491,5 @@ export const CONTACT = {
 
 export const FOOTER = {
   note: 'Customer service, technical support and operations in Springfield, Illinois. Open to full-time, part-time and contract work, on site or remote.',
-  legal: `© ${new Date().getFullYear()} Jack Vink`,
+  legal: `© ${new Date().getFullYear()} ${SITE.name}`,
 }

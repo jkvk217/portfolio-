@@ -69,7 +69,7 @@ export function Footer() {
           aria-hidden
           className="display mt-16 -mb-[0.12em] text-center text-[clamp(2.2rem,0.6rem+8vw,7rem)] leading-[0.85] tracking-[-0.07em] text-white select-none [word-spacing:0.22em]"
         >
-          Jack Vink
+          {SITE.name}
         </p>
         <div className="mt-6 flex flex-col items-start justify-between gap-3 border-t border-white/12 pt-5 text-sm text-night-muted sm:flex-row sm:items-center">
           <span className="flex items-center gap-2">
