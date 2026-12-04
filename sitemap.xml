@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  GitHub Pages serves the SPA shell from 404.html, so /about, /skills,
+  /experience and /contact all answer with HTTP 404. Listing them here would
+  hand crawlers four dead URLs, so only the root is included. The pages are
+  still linked from the site itself and render normally in a browser.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://jkvk217.github.io/portfolio-/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
