@@ -144,7 +144,10 @@ function Experience() {
   return (
     <section aria-labelledby="experience-title" className="grid gap-2">
       <Card className="flex flex-wrap items-end justify-between gap-6 p-6 sm:p-8">
-        <Title id="experience-title" lines={HOME.experienceTitle} align="left" />
+        <div>
+          <Title id="experience-title" lines={HOME.experienceTitle} align="left" />
+          <p className="mt-5 max-w-md text-pretty text-muted">{HOME.experienceIntro}</p>
+        </div>
         <ArrowLink to="/experience">Full experience</ArrowLink>
       </Card>
       <ul className="grid gap-2">

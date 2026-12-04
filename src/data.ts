@@ -88,6 +88,7 @@ export const HOME = {
     'Fifteen years across retail counters, repair benches, an insurance service desk, a virtual call centre and technical help desks. I diagnose the actual problem, explain it in plain language, keep the paperwork straight and write down the fix so the next person does not start from scratch.',
   approachTitle: ['How I', 'work'],
   experienceTitle: ['Where I', 'have worked'],
+  experienceIntro: 'Personal and professional development, pursued to enrich the lives of others through technology.',
   toolsLabel: 'What the work is done with',
   cta: {
     title: ['Hiring, or', 'need cover?'],
